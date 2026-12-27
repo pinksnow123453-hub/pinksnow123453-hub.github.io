@@ -1338,6 +1338,15 @@
             </fieldset>
 
             <fieldset class="field">
+              <legend class="field-label">대출 계획<span class="opt">(선택)</span></legend>
+              <div class="chip-group">
+                <label class="chip"><input type="radio" name="loan" value="현금 위주"><span>현금 위주</span></label>
+                <label class="chip"><input type="radio" name="loan" value="대출 필요"><span>대출 필요</span></label>
+                <label class="chip"><input type="radio" name="loan" value="잘 모름 · 같이 상담"><span>잘 모름 · 같이 상담</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
               <legend class="field-label">상담 방식<span class="opt">(선택)</span></legend>
               <div class="chip-group">
                 <label class="chip"><input type="radio" name="method" value="방문 상담"><span>방문 상담</span></label>
@@ -1583,6 +1592,7 @@
     size: "entry.2067805640",     // 희망 평형
     floor: "entry.904630432",     // 희망 층수
     budget: "entry.112101801",    // 예산대
+    loan: "entry.1220434897",    // 대출 계획
     method: "entry.253999699",    // 상담 방식
     time: "entry.1976688989",     // 희망 요일·시간대
     date: "entry.351606455",      // 희망 날짜
@@ -1936,6 +1946,7 @@
     const floors = checkVals("floor");
     const floor = floors.length ? floors.join(", ") : "미선택";
     const budget = radioVal("budget") || "미선택";
+    const loan = radioVal("loan") || "미선택";
     const method = radioVal("method") || "미선택";
     const times = checkVals("time");
     const time = times.length ? times.join(", ") : "미선택";
@@ -1954,6 +1965,7 @@
     lines.push("· 희망 평형: " + size);
     lines.push("· 희망 층수: " + floor);
     lines.push("· 예산대: " + budget);
+    lines.push("· 대출 계획: " + loan);
     lines.push("· 상담 방식: " + method);
     lines.push("· 희망 시간대: " + time);
     if (dateIso) lines.push("· 희망 날짜: " + formatDateKo(dateIso));
@@ -2028,6 +2040,7 @@
     params.append(FORM_ENTRIES.size, radioVal("size") || "미선택");
     params.append(FORM_ENTRIES.floor, floors.length ? floors.join(", ") : "미선택");
     params.append(FORM_ENTRIES.budget, radioVal("budget") || "미선택");
+    params.append(FORM_ENTRIES.loan, radioVal("loan") || "미선택");
     params.append(FORM_ENTRIES.method, radioVal("method") || "미선택");
     params.append(FORM_ENTRIES.time, times.length ? times.join(", ") : "미선택");
     params.append(FORM_ENTRIES.date, dateIso ? formatDateKo(dateIso) : "미선택");
@@ -2185,6 +2198,23 @@
 
   $("btn-goto-form").addEventListener("click", () => {
     $("section-form").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  // 대출 계획: 단일 선택 칩 — 이미 선택한 칩을 다시 누르면 해제
+  document.querySelectorAll('input[name="loan"]').forEach((r) => {
+    let wasChecked = false;
+    const label = r.closest("label");
+    label.addEventListener("pointerdown", () => { wasChecked = r.checked; });
+    r.addEventListener("keydown", (e) => {
+      if (e.key === " " && r.checked) {
+        e.preventDefault();
+        r.checked = false;
+      }
+    });
+    r.addEventListener("click", () => {
+      if (wasChecked) r.checked = false;
+      wasChecked = false;
+    });
   });
 
   // 희망 층수: '상관없음'은 다른 선택과 함께 고를 수 없게 처리
