@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pinksnow123453-hub.github.io/sitemap.xml

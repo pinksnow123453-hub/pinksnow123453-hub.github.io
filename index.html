@@ -1,0 +1,2131 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF8F2">
+<title>죽동 신성푸르지오 | 나에게 딱 맞는 집 찾기 &amp; 상담 신청</title>
+<meta name="description" content="30초 취향 밸런스 게임으로 나에게 맞는 죽동 푸르지오 타입을 찾고, 원하는 층수·시간으로 상담을 신청하세요. 죽동신성푸르지오공인중개사사무소 신아윤.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="죽동 신성푸르지오">
+<meta property="og:title" content="죽동 신성푸르지오 | 나에게 딱 맞는 집 찾기 &amp; 상담 신청">
+<meta property="og:description" content="30초 취향 밸런스 게임으로 나에게 맞는 죽동 푸르지오 타입을 찾고, 원하는 층수·시간으로 상담을 신청하세요. 죽동신성푸르지오공인중개사사무소 신아윤.">
+<meta property="og:url" content="https://pinksnow123453-hub.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://pinksnow123453-hub.github.io/">
+<style>
+  :root {
+    --bg-1: #fbf8f2;
+    --bg-2: #f2ece1;
+    --card: #fffdf9;
+    --ink: #1c2434;
+    --muted: #5f687a;
+    --line: #dfd5c6;
+    --line-soft: #ece4d7;
+    --pink: #db2777;
+    --pink-soft: #fce7f3;
+    --pink-dark: #be185d;
+    --navy-soft: #e9edf6;
+    --navy-mid: #2a3a5c;
+    --bar-dim: #9aa4b6;
+    --err: #b91c1c;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background:
+      repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 27px,
+        rgba(205, 193, 174, 0.14) 28px
+      ),
+      linear-gradient(165deg, var(--bg-1) 0%, #faf6f0 55%, var(--bg-2) 100%);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "맑은 고딕", sans-serif;
+    line-height: 1.45;
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    display: flex;
+    justify-content: center;
+    padding: 18px 14px calc(28px + env(safe-area-inset-bottom));
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 540px;
+    border: 1.5px solid var(--line);
+    border-radius: 22px;
+    padding: 6px;
+    background: rgba(255, 253, 249, 0.55);
+    box-shadow: 0 12px 34px rgba(28, 36, 52, 0.08);
+  }
+
+  .inner {
+    border: 1px solid var(--line-soft);
+    border-radius: 17px;
+    background: var(--card);
+    padding: 20px 18px 22px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line-soft);
+    margin-bottom: 18px;
+  }
+
+  .brand-name {
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .brand-name .accent { color: var(--pink); }
+
+  .brand-tel {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 6px 0;
+  }
+
+  /* ---------- 첫 화면 ---------- */
+  .badge-row {
+    display: flex;
+    justify-content: center;
+    margin: 2px 0 14px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--pink-soft);
+    color: var(--pink-dark);
+    border: 1px solid #f7cfe2;
+    border-radius: 99px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+    word-break: keep-all;
+  }
+
+  .title-area {
+    text-align: center;
+    padding: 2px 4px 14px;
+  }
+
+  h1 {
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: clamp(25px, 7.5vw, 30px);
+    line-height: 1.26;
+    margin: 0 0 12px;
+    letter-spacing: -0.03em;
+    word-break: keep-all;
+  }
+
+  h1 .accent { color: var(--pink); }
+
+  .subtitle {
+    margin: 0;
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  .facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 7px;
+    margin: 0 0 14px;
+  }
+
+  .fact-chip {
+    display: inline-block;
+    background: var(--bg-1);
+    border: 1px solid var(--line-soft);
+    border-radius: 99px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .flow {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    margin: 0 0 16px;
+    padding: 0;
+  }
+
+  .flow li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    background: var(--bg-1);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    padding: 10px 4px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.35;
+    word-break: keep-all;
+  }
+
+  .flow-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 99px;
+    background: var(--pink-soft);
+    color: var(--pink-dark);
+    font-size: 12px;
+    font-weight: 800;
+  }
+
+  .last-result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: var(--pink-soft);
+    border-radius: 11px;
+    padding: 10px 12px;
+    margin: 0 0 12px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--pink-dark);
+    text-align: center;
+    word-break: keep-all;
+  }
+
+  /* ---------- 공통 버튼 ---------- */
+  .btn-primary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 54px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 14px;
+    background: var(--pink);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(219, 39, 119, 0.24);
+    transition: transform 0.08s ease, background 0.15s ease;
+    word-break: keep-all;
+  }
+
+  .btn-primary:active { transform: scale(0.985); background: var(--pink-dark); }
+
+  .btn-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 8px 12px;
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.08s ease, background 0.15s ease;
+    word-break: keep-all;
+  }
+
+  .btn-secondary:active { transform: scale(0.985); background: var(--bg-1); }
+
+  .start-btns { display: grid; gap: 8px; }
+
+  .btn-text {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+
+  .btn-text:active { background: var(--bg-1); }
+
+  /* ---------- 게임 화면 ---------- */
+  .quiz-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .btn-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 6px 12px;
+    border: 1.5px solid var(--line);
+    border-radius: 99px;
+    background: #ffffff;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.08s ease, background 0.15s ease;
+  }
+
+  .btn-back:active { transform: scale(0.97); background: var(--bg-1); }
+
+  .quiz-badge {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--pink-dark);
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .progress-wrap { margin-bottom: 14px; }
+
+  .progress-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 7px;
+  }
+
+  .progress-topic { color: var(--pink-dark); }
+
+  .progress-track {
+    width: 100%;
+    height: 7px;
+    border-radius: 99px;
+    background: var(--line-soft);
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 0;
+    background: var(--pink);
+    border-radius: 99px;
+    transition: width 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .q-card {
+    background: var(--bg-1);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    min-height: 104px;
+    padding: 20px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .q-title {
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    margin: 0;
+    word-break: keep-all;
+  }
+
+  .choices {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .choice {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+    padding: 17px 16px;
+    min-height: 96px;
+    border: 1.5px solid var(--line);
+    border-radius: 16px;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(28, 36, 52, 0.05);
+    transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .choice:active { transform: scale(0.98); }
+
+  .choice.picked {
+    border-color: var(--pink);
+    background: var(--pink-soft);
+    box-shadow: 0 4px 14px rgba(219, 39, 119, 0.16);
+    transform: scale(0.985);
+  }
+
+  .choice-letter {
+    flex: 0 0 auto;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  .choice-a .choice-letter { background: var(--pink-soft); color: var(--pink-dark); }
+  .choice-b .choice-letter { background: var(--navy-soft); color: var(--navy-mid); }
+  .choice.picked .choice-letter { background: #ffffff; }
+
+  .choice-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.38;
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+  }
+
+  .vs {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    margin: -5px 0;
+    pointer-events: none;
+  }
+
+  .vs span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 30px;
+    border-radius: 99px;
+    border: 1px solid var(--line-soft);
+    background: var(--card);
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+
+  .quiz-hint {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  /* ---------- 결과 화면 ---------- */
+  .result-hero {
+    text-align: center;
+    padding: 8px 4px 12px;
+  }
+
+  .result-kicker {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+
+  .result-type {
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.28;
+    letter-spacing: -0.03em;
+    margin: 0 0 12px;
+    word-break: keep-all;
+  }
+
+  .result-emoji {
+    display: inline-block;
+    margin-right: 4px;
+    font-size: 28px;
+    vertical-align: -1px;
+  }
+
+  .result-name {
+    display: inline;
+    background-image: linear-gradient(transparent 64%, var(--pink-soft) 64%);
+    background-repeat: no-repeat;
+    padding: 0 2px;
+  }
+
+  .result-desc {
+    margin: 0 auto;
+    max-width: 400px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.58;
+    color: var(--ink);
+    white-space: pre-line;
+    word-break: keep-all;
+  }
+
+  .result-meta {
+    margin: 12px 0 16px;
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    word-break: keep-all;
+  }
+
+  .panel {
+    background: var(--bg-1);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px 15px;
+    margin-bottom: 12px;
+  }
+
+  .panel-title {
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0 0 12px;
+    word-break: keep-all;
+  }
+
+  .fit-row {
+    display: grid;
+    grid-template-columns: 92px 1fr 42px;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+
+  .fit-row:last-child { margin-bottom: 0; }
+
+  .fit-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  .fit-track {
+    height: 9px;
+    border-radius: 99px;
+    background: var(--line-soft);
+    overflow: hidden;
+  }
+
+  .fit-fill {
+    height: 100%;
+    width: 0;
+    border-radius: 99px;
+    background: var(--bar-dim);
+    transition: width 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .fit-row.win .fit-label { color: var(--pink-dark); }
+  .fit-row.win .fit-fill { background: var(--pink); }
+  .fit-row.win .fit-pct { color: var(--pink-dark); }
+
+  .fit-pct {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--muted);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .check-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .check-list li {
+    display: flex;
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line-soft);
+    font-size: 15px;
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  .check-list li:first-child { border-top: none; padding-top: 0; }
+  .check-list li:last-child { padding-bottom: 0; }
+
+  .check-num {
+    flex: 0 0 auto;
+    width: 18px;
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--pink);
+    line-height: 1.45;
+  }
+
+  .pick-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .pick-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding: 9px 0;
+    border-top: 1px solid var(--line-soft);
+  }
+
+  .pick-item:first-child { border-top: none; padding-top: 0; }
+  .pick-item:last-child { padding-bottom: 0; }
+
+  .pick-cat {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  .pick-val {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+
+  .fit-note {
+    margin: 10px 0 0;
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.45;
+    word-break: keep-all;
+  }
+
+  .result-cta { margin-top: 14px; }
+
+  .result-cta-note {
+    margin: 8px 0 2px;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+
+  .result-retry-row {
+    display: flex;
+    justify-content: center;
+    margin: 6px 0 0;
+  }
+
+  /* ---------- 건너뛰기 안내 ---------- */
+  .skip-block {
+    background: var(--bg-1);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px 15px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+
+  .skip-title {
+    margin: 0 0 6px;
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    word-break: keep-all;
+  }
+
+  .skip-desc {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  /* ---------- 상담 신청 폼 ---------- */
+  .form-card {
+    background: var(--bg-1);
+    border: 1.5px solid var(--line);
+    border-radius: 18px;
+    padding: 18px 15px 18px;
+    margin-top: 18px;
+    scroll-margin-top: 12px;
+  }
+
+  .step-eyebrow {
+    display: block;
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    color: var(--pink-dark);
+  }
+
+  .form-title {
+    margin: 0 0 6px;
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.3;
+    word-break: keep-all;
+  }
+
+  .form-sub {
+    margin: 0 0 16px;
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  .field {
+    border: 0;
+    margin: 0 0 15px;
+    padding: 0;
+    min-width: 0;
+  }
+
+  .field-label {
+    display: block;
+    width: 100%;
+    margin: 0 0 7px;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .field-label .opt {
+    margin-left: 4px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .field-label .req {
+    color: var(--pink);
+    font-weight: 800;
+    margin-left: 2px;
+  }
+
+  .chip-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .chip {
+    position: relative;
+    display: inline-flex;
+    cursor: pointer;
+  }
+
+  .chip input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    margin: 0;
+    pointer-events: none;
+  }
+
+  .chip span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 8px 13px;
+    border: 1.5px solid var(--line);
+    border-radius: 99px;
+    background: #ffffff;
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    word-break: keep-all;
+    transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .chip:active span { transform: scale(0.97); }
+
+  .chip input:checked + span {
+    border-color: var(--pink);
+    background: var(--pink-soft);
+    color: var(--pink-dark);
+    box-shadow: 0 3px 10px rgba(219, 39, 119, 0.14);
+  }
+
+  .chip input:focus-visible + span {
+    outline: 2px solid var(--pink);
+    outline-offset: 2px;
+  }
+
+  .text-input,
+  .memo-input {
+    display: block;
+    width: 100%;
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 12px 13px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--ink);
+    line-height: 1.4;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .text-input { min-height: 48px; }
+
+  .memo-input {
+    min-height: 84px;
+    resize: vertical;
+  }
+
+  .text-input::placeholder,
+  .memo-input::placeholder {
+    color: #9aa1ad;
+    font-size: 14.5px;
+  }
+
+  .text-input:focus,
+  .memo-input:focus {
+    outline: none;
+    border-color: var(--pink);
+    box-shadow: 0 0 0 3px rgba(219, 39, 119, 0.14);
+  }
+
+  .text-input.invalid,
+  .memo-input.invalid {
+    border-color: var(--err);
+    box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.12);
+  }
+
+  .field-help {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.45;
+    word-break: keep-all;
+  }
+
+  .err {
+    margin: 6px 0 0;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--err);
+    line-height: 1.45;
+    word-break: keep-all;
+  }
+
+  .two-col {
+    display: grid;
+    gap: 15px;
+  }
+
+  .consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 12px 12px;
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    background: #ffffff;
+    cursor: pointer;
+  }
+
+  .consent input {
+    flex: 0 0 auto;
+    width: 20px;
+    height: 20px;
+    margin: 2px 0 0;
+    accent-color: var(--pink);
+    cursor: pointer;
+  }
+
+  .consent-text {
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--ink);
+    word-break: keep-all;
+  }
+
+  .consent-text strong { color: var(--pink-dark); }
+
+  .consent.invalid { border-color: var(--err); }
+
+  .privacy-details {
+    margin: 8px 0 16px;
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 10px 12px;
+  }
+
+  .privacy-details summary {
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  .privacy-details ul {
+    margin: 8px 0 2px;
+    padding-left: 16px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+
+  .privacy-details li { margin-bottom: 3px; }
+  .privacy-details li:last-child { margin-bottom: 0; }
+
+  .form-divider {
+    height: 1px;
+    background: var(--line-soft);
+    margin: 4px 0 16px;
+  }
+
+  .submit-note {
+    margin: 10px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+
+  /* ---------- 접수 완료 화면 ---------- */
+  .done-hero {
+    text-align: center;
+    padding: 6px 4px 12px;
+  }
+
+  .done-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 0 10px;
+    border-radius: 99px;
+    background: var(--pink-soft);
+    color: var(--pink);
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  .done-title {
+    margin: 0 0 8px;
+    font-family: "Hahmlet", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.3;
+    word-break: keep-all;
+  }
+
+  .done-sub {
+    margin: 0 auto;
+    max-width: 360px;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.55;
+    word-break: keep-all;
+  }
+
+  .sample-warn {
+    margin: 0 0 12px;
+    padding: 11px 13px;
+    border: 1px solid #f7cfe2;
+    border-radius: 12px;
+    background: var(--pink-soft);
+    color: var(--pink-dark);
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.55;
+    text-align: center;
+    word-break: keep-all;
+  }
+
+  .done-actions {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .copy-status {
+    min-height: 18px;
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.45;
+    word-break: keep-all;
+    color: var(--muted);
+  }
+
+  .copy-status.ok { color: #0f766e; }
+  .copy-status.bad { color: var(--err); }
+
+  .summary-panel {
+    background: var(--bg-1);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px 14px;
+    margin-bottom: 12px;
+  }
+
+  .summary-text {
+    margin: 0;
+    padding: 13px 13px;
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+
+  .guide-list {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--ink);
+    word-break: keep-all;
+  }
+
+  .guide-list li { margin-bottom: 6px; }
+  .guide-list li:last-child { margin-bottom: 0; }
+
+  .done-foot-btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 12px;
+  }
+
+  /* ---------- 안내 문구·푸터 ---------- */
+  .sample-note {
+    margin: 14px 0 0;
+    font-size: 11px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+
+  .site-footer {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line-soft);
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.65;
+    word-break: keep-all;
+  }
+
+  .site-footer p { margin: 0; }
+  .site-footer .biz { color: var(--ink); font-weight: 700; font-size: 12px; }
+  .site-footer a { color: var(--muted); text-decoration: none; font-weight: 700; }
+
+  .footnote {
+    margin-top: 16px;
+    font-size: 11.5px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+
+  .hidden { display: none !important; }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .enter { animation: rise 0.24s ease both; }
+
+  @media (max-width: 360px) {
+    .brand { gap: 6px; }
+    .brand-name { font-size: 14px; white-space: nowrap; }
+    .brand-tel { font-size: 11.5px; }
+    .q-title { font-size: 20px; }
+    .choice-text { font-size: 17.5px; }
+    .result-type { font-size: 26px; }
+    .fit-row { grid-template-columns: 82px 1fr 38px; }
+    .chip span { padding: 8px 11px; font-size: 13.5px; }
+    .form-title { font-size: 21px; }
+    .done-title { font-size: 23px; }
+  }
+
+  @media (min-width: 640px) {
+    body { padding-top: 28px; }
+    .wrap { max-width: 580px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .enter { animation: none; }
+    .progress-fill, .fit-fill, .choice, .btn-primary, .btn-secondary, .chip span, .btn-back { transition: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="inner">
+      <div class="brand">
+        <div class="brand-name">죽동 <span class="accent">신성</span>푸르지오</div>
+        <a class="brand-tel" href="tel:010-7402-5585">010-7402-5585</a>
+      </div>
+
+      <!-- ===== Step 1 · 첫 화면 ===== -->
+      <section id="view-start">
+        <div class="badge-row">
+          <span class="badge">죽동 신성푸르지오 · 상담·방문 사전 예약제</span>
+        </div>
+
+        <div class="title-area">
+          <h1>나에게 딱 맞는<br><span class="accent">죽동 푸르지오</span> 찾기</h1>
+          <p class="subtitle">30초 취향 게임 하고, 원하는 층수·시간으로<br>상담 요청까지 한 번에</p>
+        </div>
+
+        <div class="facts" aria-label="죽동 푸르지오 단지 정보">
+          <span class="fact-chip">638세대</span>
+          <span class="fact-chip">2015년 6월 입주</span>
+          <span class="fact-chip">29평 · 34평</span>
+          <span class="fact-chip">반석천·녹지 인접</span>
+          <span class="fact-chip">주차 약 1.2대/세대</span>
+        </div>
+
+        <ol class="flow" aria-label="진행 순서">
+          <li><span class="flow-num" aria-hidden="true">1</span><span>취향 게임<br>8문항</span></li>
+          <li><span class="flow-num" aria-hidden="true">2</span><span>유형·체크<br>포인트 확인</span></li>
+          <li><span class="flow-num" aria-hidden="true">3</span><span>상담·희망<br>시간 신청</span></li>
+        </ol>
+
+        <div class="last-result hidden" id="last-result">
+          <span id="last-result-text"></span>
+        </div>
+
+        <div class="start-btns">
+          <button class="btn-primary" id="btn-start" type="button">취향 밸런스 게임 시작하기</button>
+          <button class="btn-secondary" id="btn-skip" type="button">게임 건너뛰고 바로 상담 신청하기</button>
+        </div>
+
+        <p class="sample-note">※ 신청서 작성 후 [문자로 바로 보내기] 또는 [전화 바로 걸기]를 눌러 주시면 대표님께 바로 전달됩니다.</p>
+      </section>
+
+      <!-- ===== Step 2 · 밸런스 게임 ===== -->
+      <section id="view-quiz" class="hidden">
+        <div class="quiz-nav">
+          <button class="btn-back" id="btn-back" type="button">← 이전으로</button>
+          <span class="quiz-badge">STEP 2 · 취향 밸런스 게임</span>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="progress-text">1 / 8</span>
+            <span class="progress-topic" id="progress-topic"></span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="게임 진행률" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="q-stage">
+          <div class="q-card">
+            <h2 class="q-title" id="q-title"></h2>
+          </div>
+
+          <div class="choices">
+            <button class="choice choice-a" id="choice-a" type="button">
+              <span class="choice-letter" aria-hidden="true">A</span>
+              <span class="choice-text" id="choice-a-text"></span>
+            </button>
+            <div class="vs" aria-hidden="true"><span>VS</span></div>
+            <button class="choice choice-b" id="choice-b" type="button">
+              <span class="choice-letter" aria-hidden="true">B</span>
+              <span class="choice-text" id="choice-b-text"></span>
+            </button>
+          </div>
+        </div>
+
+        <p class="quiz-hint">더 끌리는 쪽을 가볍게 눌러 주세요</p>
+      </section>
+
+      <!-- ===== Step 3 · 결과 + 상담·희망 시간 신청 ===== -->
+      <section id="view-result" class="hidden">
+        <div id="result-block">
+          <div class="result-hero">
+            <p class="result-kicker">나의 죽동 푸르지오 타입은</p>
+            <h2 class="result-type">
+              <span class="result-emoji" id="result-emoji" aria-hidden="true"></span><span class="result-name" id="result-name"></span>
+            </h2>
+            <p class="result-desc" id="result-desc"></p>
+          </div>
+          <p class="result-meta" id="result-meta"></p>
+
+          <div class="panel">
+            <h3 class="panel-title">내 취향 그래프</h3>
+            <div id="fit-rows"></div>
+            <p class="fit-note">유형별로 고를 수 있었던 기회 대비 내 선택 비율이에요. 동률이면 위쪽 유형이 우선이에요.</p>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">죽동 푸르지오에서 꼭 체크할 3가지</h3>
+            <ol class="check-list" id="check-list"></ol>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">내가 고른 8개 취향</h3>
+            <ul class="pick-list" id="pick-list"></ul>
+          </div>
+
+          <div class="result-cta">
+            <button class="btn-primary" id="btn-goto-form" type="button">상담·희망 시간 신청서 작성하러 가기 ↓</button>
+            <p class="result-cta-note">취향 유형과 8개 선택 요약이 상담 신청서에 자동으로 함께 정리돼요.</p>
+          </div>
+
+          <div class="result-retry-row">
+            <button class="btn-text" id="btn-retry" type="button">↺ 게임 다시 해 보기</button>
+          </div>
+        </div>
+
+        <div id="skip-block" class="skip-block hidden">
+          <p class="skip-title">취향 게임을 건너뛰고<br>상담만 신청합니다</p>
+          <p class="skip-desc">원하시면 먼저 30초 취향 게임을 해 보고<br>나에게 맞는 유형을 확인하실 수 있어요.</p>
+          <button class="btn-secondary" id="btn-game-from-skip" type="button">취향 밸런스 게임 해 보기</button>
+        </div>
+
+        <div class="form-card" id="section-form">
+          <span class="step-eyebrow" id="form-eyebrow">STEP 3 · 결과 확인 + 상담·희망 시간 신청</span>
+          <h2 class="form-title">상담·희망 시간 신청</h2>
+          <p class="form-sub">원하는 층수와 시간대를 골라 주시면, 대표님이 확인 후 원하시는 시간에 맞춰 연락드립니다.</p>
+
+          <form id="consult-form" novalidate>
+            <fieldset class="field">
+              <legend class="field-label">거래 유형<span class="opt">(선택)</span></legend>
+              <div class="chip-group">
+                <label class="chip"><input type="radio" name="deal" value="매매"><span>매매</span></label>
+                <label class="chip"><input type="radio" name="deal" value="전세"><span>전세</span></label>
+                <label class="chip"><input type="radio" name="deal" value="월세"><span>월세</span></label>
+                <label class="chip"><input type="radio" name="deal" value="갈아타기"><span>갈아타기</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field-label">희망 평형<span class="opt">(선택)</span></legend>
+              <div class="chip-group">
+                <label class="chip"><input type="radio" name="size" value="29평"><span>29평</span></label>
+                <label class="chip"><input type="radio" name="size" value="34평"><span>34평</span></label>
+                <label class="chip"><input type="radio" name="size" value="상관없음"><span>상관없음</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field-label">희망 층수<span class="opt">(복수 선택 가능)</span></legend>
+              <div class="chip-group">
+                <label class="chip"><input type="checkbox" name="floor" value="저층·필로티"><span>저층·필로티</span></label>
+                <label class="chip"><input type="checkbox" name="floor" value="중층"><span>중층</span></label>
+                <label class="chip"><input type="checkbox" name="floor" value="고층"><span>고층</span></label>
+                <label class="chip"><input type="checkbox" name="floor" value="상관없음" data-none="true"><span>상관없음</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field-label">예산대<span class="opt">(선택)</span></legend>
+              <div class="chip-group">
+                <label class="chip"><input type="radio" name="budget" value="4억대 이하"><span>4억대 이하</span></label>
+                <label class="chip"><input type="radio" name="budget" value="5억대"><span>5억대</span></label>
+                <label class="chip"><input type="radio" name="budget" value="6억대 이상"><span>6억대 이상</span></label>
+                <label class="chip"><input type="radio" name="budget" value="상담 후 결정"><span>상담 후 결정</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field-label">상담 방식<span class="opt">(선택)</span></legend>
+              <div class="chip-group">
+                <label class="chip"><input type="radio" name="method" value="방문 상담"><span>방문 상담</span></label>
+                <label class="chip"><input type="radio" name="method" value="전화 상담"><span>전화 상담</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend class="field-label">희망 요일·시간대<span class="opt">(복수 선택 가능)</span></legend>
+              <div class="chip-group">
+                <label class="chip"><input type="checkbox" name="time" value="평일 오전"><span>평일 오전</span></label>
+                <label class="chip"><input type="checkbox" name="time" value="평일 오후"><span>평일 오후</span></label>
+                <label class="chip"><input type="checkbox" name="time" value="평일 저녁"><span>평일 저녁</span></label>
+                <label class="chip"><input type="checkbox" name="time" value="주말 오전"><span>주말 오전</span></label>
+                <label class="chip"><input type="checkbox" name="time" value="주말 오후"><span>주말 오후</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label class="field-label" for="f-date">희망 날짜<span class="opt">(선택)</span></label>
+              <input class="text-input" type="date" id="f-date" name="date">
+            </div>
+
+            <div class="field">
+              <label class="field-label" for="f-memo">메모<span class="opt">(선택)</span></label>
+              <textarea class="memo-input" id="f-memo" name="memo" maxlength="300" rows="3" placeholder="예: 주말 오전 방문 희망, 초등학교 가까운 동 선호"></textarea>
+            </div>
+
+            <div class="form-divider" aria-hidden="true"></div>
+
+            <div class="two-col">
+              <div class="field">
+                <label class="field-label" for="f-name">이름<span class="req" aria-hidden="true">*</span><span class="opt">(필수)</span></label>
+                <input class="text-input" type="text" id="f-name" name="name" maxlength="30" autocomplete="name" placeholder="성함을 입력해 주세요" aria-describedby="err-name">
+                <p class="err hidden" id="err-name" role="alert"></p>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="f-phone">연락처<span class="req" aria-hidden="true">*</span><span class="opt">(필수)</span></label>
+                <input class="text-input" type="tel" id="f-phone" name="phone" maxlength="20" inputmode="tel" autocomplete="tel" placeholder="010-1234-5678" aria-describedby="err-phone">
+                <p class="err hidden" id="err-phone" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="consent" id="consent-wrap" for="f-consent">
+                <input type="checkbox" id="f-consent" name="consent" aria-describedby="err-consent">
+                <span class="consent-text"><strong>[필수]</strong> 개인정보 수집·이용에 동의합니다. 상담 조율 목적으로만 사용하며 외부에 제공하지 않습니다.</span>
+              </label>
+              <p class="err hidden" id="err-consent" role="alert"></p>
+            </div>
+
+            <details class="privacy-details">
+              <summary>개인정보 수집·이용 안내 보기</summary>
+              <ul>
+                <li>수집 항목: 이름, 연락처, 희망 거래 조건(유형·평형·층수·예산·시간대), 취향 게임 선택 결과, 메모</li>
+                <li>이용 목적: 상담 일정 조율 및 상담 응대</li>
+                <li>보유·이용 기간: 상담 완료 후 지체 없이 파기. 다만 관계 법령에 따라 보존이 필요한 경우에는 해당 기간 동안 보관합니다.</li>
+                <li>동의를 거부하실 권리가 있으며, 거부하시면 상담 신청이 제한됩니다.</li>
+                <li>제출된 내용은 상담 조율 목적으로만 사용하며 외부에 제공하지 않습니다.</li>
+              </ul>
+            </details>
+
+            <button class="btn-primary" id="btn-submit" type="submit">상담 신청 접수하기</button>
+            <p class="submit-note">접수 버튼을 누르면 입력하신 내용과 취향 게임 결과가 하나의 상담 신청서로 정리됩니다.</p>
+            <p class="sample-note">※ 신청서 작성 후 [문자로 바로 보내기] 또는 [전화 바로 걸기]를 눌러 주시면 대표님께 바로 전달됩니다.</p>
+          </form>
+        </div>
+
+        <p class="footnote">재미로 보는 취향 테스트예요 · 죽동신성푸르지오공인중개사사무소</p>
+      </section>
+
+      <!-- ===== Step 4 · 접수 완료·조율 안내 ===== -->
+      <section id="view-done" class="hidden">
+        <div class="done-hero">
+          <div class="done-mark" aria-hidden="true">✓</div>
+          <span class="step-eyebrow">STEP 4 · 접수 완료·조율 안내</span>
+          <h2 class="done-title">상담 신청 내용이<br>정리됐어요</h2>
+          <p class="done-sub">영업시간 09:30~20:00(사전 예약제) 안에 대표님이 확인 후 연락드립니다.</p>
+        </div>
+
+        <p class="sample-warn">아직 자동 전송되지 않았어요.<br>아래 <strong>[문자로 바로 보내기]</strong> 또는 <strong>[전화 바로 걸기]</strong> 버튼을 눌러 대표님께 전달해 주세요.</p>
+
+        <div class="done-actions">
+          <a class="btn-primary" id="btn-sms" href="sms:010-7402-5585">문자로 바로 보내기</a>
+          <a class="btn-secondary" id="btn-tel" href="tel:010-7402-5585">전화 바로 걸기</a>
+          <button class="btn-secondary" id="btn-copy" type="button">내용 복사하기</button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+
+        <div class="summary-panel">
+          <h3 class="panel-title">보낼 상담 신청 내용</h3>
+          <pre class="summary-text" id="summary-text" tabindex="0" aria-label="보낼 상담 신청 내용"></pre>
+        </div>
+
+        <div class="panel">
+          <h3 class="panel-title">진행 안내</h3>
+          <ol class="guide-list">
+            <li>접수 내용을 확인한 뒤 영업시간(09:30~20:00) 안에 대표님이 직접 연락드립니다.</li>
+            <li>방문 상담을 원하시면 희망 시간에 맞춰 사무소(대전 유성구 죽동로 251 상가 103호)로 안내드립니다.</li>
+            <li>매물 상황은 그날 기준으로 달라질 수 있어, 통화할 때 최신 매물로 다시 정리해 드립니다.</li>
+          </ol>
+        </div>
+
+        <div class="done-foot-btns">
+          <button class="btn-text" id="btn-edit" type="button">내용 수정하기</button>
+          <button class="btn-text" id="btn-restart" type="button">처음부터 다시 하기</button>
+        </div>
+      </section>
+
+      <footer class="site-footer" aria-label="사무소 정보">
+        <p class="biz">죽동신성푸르지오공인중개사사무소</p>
+        <p>대표 신아윤 · 등록번호 유성구 제3313호</p>
+        <p>대전 유성구 죽동로 251 상가 103호</p>
+        <p>연락처 <a href="tel:010-7402-5585">010-7402-5585</a> · 영업시간 09:30~20:00 (사전 예약제)</p>
+      </footer>
+    </div>
+  </div>
+
+<script>
+  /* ===== 밸런스 게임 데이터·판정 로직: mini-apps/home-balance-game/index.html 그대로 ===== */
+  const ROUNDS = [
+    {
+      topic: "평형 선택",
+      question: "평수, 어느 쪽이 더 끌리세요?",
+      a: { key: "value", text: "실속 있는 29평 (예산 부담 덜기)" },
+      b: { key: "view", text: "넉넉한 34평 (여유 공간·수납)" }
+    },
+    {
+      topic: "동 위치",
+      question: "단지 안에서 위치, 어느 쪽이 좋으세요?",
+      a: { key: "cozy", text: "안쪽 조용한 녹지·나무뷰" },
+      b: { key: "city", text: "상가·출입·큰길 접근 편한 동" }
+    },
+    {
+      topic: "층수·전망",
+      question: "창밖 전망, 어느 쪽이 좋으세요?",
+      a: { key: "cozy", text: "저·중층 초록 나무뷰 (가성비)" },
+      b: { key: "view", text: "고층 탁 트인 뻥뷰 (개방감)" }
+    },
+    {
+      topic: "수리 상태",
+      question: "집 상태를 고를 때, 나는?",
+      a: { key: "ready", text: "몸만 들어오는 깔끔 올수리집" },
+      b: { key: "value", text: "가격 아끼는 기본집 + 취향 수리" }
+    },
+    {
+      topic: "구조·공간 활용",
+      question: "같은 평형이라면 어떤 구조가 더 끌리세요?",
+      a: { key: "ready", text: "수납이 넉넉한 구조" },
+      b: { key: "view", text: "거실·방이 넓게 빠진 구조" }
+    },
+    {
+      topic: "예산 vs 만족",
+      question: "가격과 만족, 나의 기준은?",
+      a: { key: "value", text: "무리 없는 합리적 가격 우선" },
+      b: { key: "city", text: "층·향·위치 좋으면 조금 더 써도 OK" }
+    },
+    {
+      topic: "평면 타입",
+      question: "실제 집을 볼 때 어떤 평면이 더 끌리세요?",
+      a: { key: "ready", text: "맞통풍 시원한 판상형" },
+      b: { key: "view", text: "개방감·뷰 좋은 타워형" }
+    },
+    {
+      topic: "입주 시기",
+      question: "이사 일정은 어떤 편이 좋으세요?",
+      a: { key: "ready", text: "바로 입주 가능한 집" },
+      b: { key: "value", text: "시기 여유 있는 집" }
+    }
+  ];
+
+  const TYPES = {
+    cozy: {
+      emoji: "🌿",
+      name: "숲뷰·조용함 힐링파",
+      bar: "숲뷰·조용함",
+      desc: [
+        "단지 안쪽 조용한 녹지와 나무뷰를 좋아하는 타입이에요.",
+        "죽동 푸르지오는 반석천과 녹지가 가까워요. 산책하고 쉬기 좋은 집을 찾아보세요."
+      ],
+      checks: [
+        "창밖 나무와 소음은 시간대별로 확인하세요. 낮 햇빛과 저녁 산책·놀이 소리는 다르게 느껴져요.",
+        "저·중층 나무뷰는 앞 동과 나무 높이에 따라 채광·사생활이 달라요. 직접 올라가 확인하세요.",
+        "산책로와 반석천까지 걸어 나가는 동선을 한 번 따라가 보세요."
+      ]
+    },
+    view: {
+      emoji: "🌇",
+      name: "고층·뻥뷰 로열파",
+      bar: "고층·뻥뷰",
+      desc: [
+        "34평·고층의 시야 개방감을 중시하는 타입이에요.",
+        "죽동 푸르지오 34평(111A·111C·112B㎡)에서 탁 트인 뻥뷰와 여유 공간을 누려 보세요."
+      ],
+      checks: [
+        "거실·방이 넓게 빠진 만큼 실제 수납장·팬트리 용량이 충분한지 열어 확인하세요.",
+        "고층은 엘리베이터 대수·대기 시간, 바람 소리, 층별 관리비까지 확인하세요.",
+        "동간 거리와 실제 조망을 보고, 앞으로 새 건물이 들어설 계획은 없는지도 살펴보세요."
+      ]
+    },
+    ready: {
+      emoji: "✨",
+      name: "몸만 쏙! 실속완성파",
+      bar: "실속완성",
+      desc: [
+        "수납·동선·관리 상태까지 챙겨 바로 편하게 입주하고 싶은 타입이에요.",
+        "2015년 6월 입주한 죽동 푸르지오에서 수리 걱정 없이 몸만 쏙 들어가고 싶으신 분이죠."
+      ],
+      checks: [
+        "샷시·중문·주방·욕실의 수리 연식과 하자 보증이 남았는지 확인하세요.",
+        "결로·누수 흔적을 특히 욕실과 베란다 창가에서 꼼꼼히 살펴보세요.",
+        "수납 공간·동선과 실제 크기는 도면과 다를 수 있어요. 수납장을 열어 보고 직접 재 보세요."
+      ]
+    },
+    value: {
+      emoji: "📍",
+      name: "가성비·동선 알짜파",
+      bar: "가성비·동선",
+      desc: [
+        "예산 효율과 출입·상가 편의성을 함께 챙기는 타입이에요.",
+        "죽동 푸르지오에서 알짜 가격과 편한 동선을 함께 찾아보세요."
+      ],
+      checks: [
+        "출퇴근 시간대 주차와 출입 동선을 확인하세요. 죽동 푸르지오는 세대당 주차 약 1.2대예요.",
+        "기본집은 수리비까지 포함한 총 예산으로 비교하세요. 취득세·중개보수도 넣어서요.",
+        "실거래가와 호가를 함께 비교해 적정 가격인지 따져 보세요."
+      ]
+    }
+  };
+
+  const TYPE_ORDER = ["cozy", "view", "ready", "value"];
+  const KEY_PLAYS = "home_balance_plays";
+  const KEY_LAST = "home_balance_last_type";
+
+  function typeOf(key) {
+    return key === "city" ? "value" : key;
+  }
+
+  const OPP = { cozy: 0, view: 0, ready: 0, value: 0 };
+  ROUNDS.forEach((r) => {
+    OPP[typeOf(r.a.key)] += 1;
+    OPP[typeOf(r.b.key)] += 1;
+  });
+
+  // 선택 점수(유형별 기회 대비 선택 비율)로 유형 판정.
+  // 동점이면 TYPE_ORDER 순서(힐링 → 뻥뷰 → 실속완성 → 가성비·동선) 우선.
+  function judgeType(sides) {
+    const counts = { cozy: 0, view: 0, ready: 0, value: 0 };
+    sides.forEach((side, i) => {
+      const opt = side === "A" ? ROUNDS[i].a : ROUNDS[i].b;
+      counts[typeOf(opt.key)] += 1;
+    });
+    let best = null;
+    let bestShare = -1;
+    TYPE_ORDER.forEach((t) => {
+      const share = counts[t] / OPP[t];
+      if (share > bestShare) {
+        bestShare = share;
+        best = t;
+      }
+    });
+    return { type: best, counts };
+  }
+
+  /* ===== 상태 ===== */
+  let idx = 0;
+  let picks = [];
+  let locked = false;
+  let lockTimer = null;
+  let lastResult = null;
+  let lastSummary = "";
+
+  const $ = (id) => document.getElementById(id);
+
+  function readInt(key) {
+    try {
+      const v = parseInt(localStorage.getItem(key) || "0", 10);
+      return isNaN(v) || v < 0 ? 0 : v;
+    } catch (e) {
+      return 0;
+    }
+  }
+
+  function writeInt(key, val) {
+    try { localStorage.setItem(key, String(val)); } catch (e) {}
+  }
+
+  function readLast() {
+    try {
+      const v = localStorage.getItem(KEY_LAST) || "";
+      return Object.prototype.hasOwnProperty.call(TYPES, v) ? v : "";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function writeLast(val) {
+    try { localStorage.setItem(KEY_LAST, val); } catch (e) {}
+  }
+
+  const VIEWS = ["view-start", "view-quiz", "view-result", "view-done"];
+
+  function showView(id) {
+    VIEWS.forEach((v) => {
+      $(v).classList.toggle("hidden", v !== id);
+    });
+    if (id === "view-start") refreshStart();
+    const sec = $(id);
+    sec.classList.remove("enter");
+    void sec.offsetWidth;
+    sec.classList.add("enter");
+    window.scrollTo(0, 0);
+  }
+
+  function refreshStart() {
+    const last = readLast();
+    const box = $("last-result");
+    if (last) {
+      const t = TYPES[last];
+      $("last-result-text").textContent = "최근 취향 결과 · " + t.emoji + " " + t.name;
+      box.classList.remove("hidden");
+    } else {
+      box.classList.add("hidden");
+    }
+  }
+
+  /* ===== 밸런스 게임 ===== */
+  function startGame() {
+    idx = 0;
+    picks = [];
+    locked = false;
+    if (lockTimer) { clearTimeout(lockTimer); lockTimer = null; }
+    showView("view-quiz");
+    renderRound();
+  }
+
+  function renderRound() {
+    const r = ROUNDS[idx];
+    const total = ROUNDS.length;
+
+    $("progress-text").textContent = (idx + 1) + " / " + total;
+    $("progress-topic").textContent = r.topic;
+    $("progress-fill").style.width = (((idx + 1) / total) * 100) + "%";
+    const bar = $("progress-bar");
+    bar.setAttribute("aria-valuenow", String(idx + 1));
+    bar.setAttribute("aria-valuetext", (idx + 1) + " / " + total + " " + r.topic);
+
+    $("q-title").textContent = r.question;
+    $("choice-a-text").textContent = r.a.text;
+    $("choice-b-text").textContent = r.b.text;
+
+    $("choice-a").classList.remove("picked");
+    $("choice-b").classList.remove("picked");
+
+    const stage = $("q-stage");
+    stage.classList.remove("enter");
+    void stage.offsetWidth;
+    stage.classList.add("enter");
+  }
+
+  function choose(side) {
+    if (locked) return;
+    locked = true;
+    const btn = side === "A" ? $("choice-a") : $("choice-b");
+    btn.classList.add("picked");
+
+    lockTimer = window.setTimeout(() => {
+      lockTimer = null;
+      btn.classList.remove("picked");
+      locked = false;
+      picks[idx] = side;
+      if (idx < ROUNDS.length - 1) {
+        idx += 1;
+        renderRound();
+      } else {
+        finishGame();
+      }
+    }, 230);
+  }
+
+  function goBack() {
+    if (locked) {
+      if (lockTimer) { clearTimeout(lockTimer); lockTimer = null; }
+      locked = false;
+      $("choice-a").classList.remove("picked");
+      $("choice-b").classList.remove("picked");
+      return;
+    }
+    if (idx === 0) {
+      picks = [];
+      showView("view-start");
+      return;
+    }
+    idx -= 1;
+    picks.length = idx;
+    renderRound();
+  }
+
+  /* ===== 결과 ===== */
+  function setResultMode(hasGame) {
+    $("result-block").classList.toggle("hidden", !hasGame);
+    $("skip-block").classList.toggle("hidden", hasGame);
+    $("form-eyebrow").textContent = hasGame
+      ? "STEP 3 · 결과 확인 + 상담·희망 시간 신청"
+      : "STEP 3 · 상담·희망 시간 신청";
+  }
+
+  function buildFitRows(counts, winner) {
+    const wrap = $("fit-rows");
+    wrap.innerHTML = "";
+    TYPE_ORDER.forEach((t) => {
+      const pct = Math.round((counts[t] / OPP[t]) * 100);
+      const row = document.createElement("div");
+      row.className = "fit-row" + (t === winner ? " win" : "");
+      row.setAttribute("data-type", t);
+
+      const label = document.createElement("div");
+      label.className = "fit-label";
+      label.textContent = TYPES[t].bar;
+
+      const track = document.createElement("div");
+      track.className = "fit-track";
+      const fill = document.createElement("div");
+      fill.className = "fit-fill";
+      fill.setAttribute("data-pct", String(pct));
+      track.appendChild(fill);
+
+      const p = document.createElement("div");
+      p.className = "fit-pct";
+      p.textContent = pct + "%";
+
+      row.appendChild(label);
+      row.appendChild(track);
+      row.appendChild(p);
+      wrap.appendChild(row);
+    });
+  }
+
+  function animateFitBars() {
+    const fills = document.querySelectorAll("#fit-rows .fit-fill");
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        fills.forEach((f) => {
+          f.style.width = (f.getAttribute("data-pct") || "0") + "%";
+        });
+      });
+    });
+  }
+
+  function renderResult(res, plays, prevLast) {
+    const t = TYPES[res.type];
+
+    $("result-emoji").textContent = t.emoji;
+    $("result-name").textContent = t.name;
+    $("result-desc").textContent = t.desc.join("\n");
+
+    let meta = "참여 " + plays + "회째";
+    if (prevLast && TYPES[prevLast]) meta += " · 지난번엔 " + TYPES[prevLast].name;
+    else meta += " · 첫 참여";
+    $("result-meta").textContent = meta;
+
+    buildFitRows(res.counts, res.type);
+
+    const checks = $("check-list");
+    checks.innerHTML = "";
+    t.checks.forEach((txt, i) => {
+      const li = document.createElement("li");
+      const num = document.createElement("span");
+      num.className = "check-num";
+      num.textContent = String(i + 1);
+      const body = document.createElement("span");
+      body.textContent = txt;
+      li.appendChild(num);
+      li.appendChild(body);
+      checks.appendChild(li);
+    });
+
+    const list = $("pick-list");
+    list.innerHTML = "";
+    res.picks.forEach((side, i) => {
+      const r = ROUNDS[i];
+      const opt = side === "A" ? r.a : r.b;
+      const li = document.createElement("li");
+      li.className = "pick-item";
+      const cat = document.createElement("span");
+      cat.className = "pick-cat";
+      cat.textContent = (i + 1) + ". " + r.topic;
+      const val = document.createElement("span");
+      val.className = "pick-val";
+      val.textContent = opt.text;
+      li.appendChild(cat);
+      li.appendChild(val);
+      list.appendChild(li);
+    });
+  }
+
+  function finishGame() {
+    const res = judgeType(picks);
+    const prevLast = readLast();
+    const plays = readInt(KEY_PLAYS) + 1;
+
+    writeInt(KEY_PLAYS, plays);
+    writeLast(res.type);
+
+    lastResult = { type: res.type, counts: res.counts, picks: picks.slice() };
+    renderResult(lastResult, plays, prevLast);
+    setResultMode(true);
+    showView("view-result");
+    animateFitBars();
+  }
+
+  function openFormFromSkip() {
+    lastResult = null;
+    setResultMode(false);
+    showView("view-result");
+    window.setTimeout(() => {
+      $("section-form").scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 60);
+  }
+
+  /* ===== 상담 신청 폼 ===== */
+  function radioVal(name) {
+    const el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : "";
+  }
+
+  function checkVals(name) {
+    return Array.prototype.slice
+      .call(document.querySelectorAll('input[name="' + name + '"]:checked'))
+      .map((el) => el.value);
+  }
+
+  function formatPhone(d) {
+    if (d.length === 11) return d.slice(0, 3) + "-" + d.slice(3, 7) + "-" + d.slice(7);
+    if (d.length === 10) return d.slice(0, 3) + "-" + d.slice(3, 6) + "-" + d.slice(6);
+    return d;
+  }
+
+  function formatDateKo(iso) {
+    const p = iso.split("-");
+    if (p.length !== 3) return iso;
+    const d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+    const days = ["일", "월", "화", "수", "목", "금", "토"];
+    if (isNaN(d.getTime())) return iso;
+    return p[0] + "년 " + Number(p[1]) + "월 " + Number(p[2]) + "일 (" + days[d.getDay()] + ")";
+  }
+
+  function setError(inputId, errId, msg) {
+    const input = $(inputId);
+    const err = $(errId);
+    if (input) input.classList.add("invalid");
+    if (input) input.setAttribute("aria-invalid", "true");
+    err.textContent = msg;
+    err.classList.remove("hidden");
+  }
+
+  function clearErrors() {
+    ["f-name", "f-phone"].forEach((id) => {
+      $(id).classList.remove("invalid");
+      $(id).removeAttribute("aria-invalid");
+    });
+    $("f-consent").removeAttribute("aria-invalid");
+    $("consent-wrap").classList.remove("invalid");
+    ["err-name", "err-phone", "err-consent"].forEach((id) => {
+      $(id).textContent = "";
+      $(id).classList.add("hidden");
+    });
+  }
+
+  function buildSummary() {
+    const name = $("f-name").value.trim();
+    const phone = formatPhone($("f-phone").value.replace(/\D/g, ""));
+    const deal = radioVal("deal") || "미선택";
+    const size = radioVal("size") || "미선택";
+    const floors = checkVals("floor");
+    const floor = floors.length ? floors.join(", ") : "미선택";
+    const budget = radioVal("budget") || "미선택";
+    const method = radioVal("method") || "미선택";
+    const times = checkVals("time");
+    const time = times.length ? times.join(", ") : "미선택";
+    const dateIso = $("f-date").value;
+    const memo = $("f-memo").value.trim().replace(/\s+/g, " ");
+
+    const lines = [];
+    lines.push("[죽동 신성푸르지오 상담 신청]");
+    lines.push("");
+    lines.push("■ 신청자");
+    lines.push("· 이름: " + name);
+    lines.push("· 연락처: " + phone);
+    lines.push("");
+    lines.push("■ 상담 희망 조건");
+    lines.push("· 거래 유형: " + deal);
+    lines.push("· 희망 평형: " + size);
+    lines.push("· 희망 층수: " + floor);
+    lines.push("· 예산대: " + budget);
+    lines.push("· 상담 방식: " + method);
+    lines.push("· 희망 시간대: " + time);
+    if (dateIso) lines.push("· 희망 날짜: " + formatDateKo(dateIso));
+    if (memo) lines.push("· 메모: " + memo);
+    lines.push("");
+    lines.push("■ 취향 밸런스 게임");
+    if (lastResult && TYPES[lastResult.type]) {
+      const t = TYPES[lastResult.type];
+      const pct = Math.round((lastResult.counts[lastResult.type] / OPP[lastResult.type]) * 100);
+      lines.push("· 유형: " + t.emoji + " " + t.name + " (" + t.bar + " " + pct + "%)");
+      lastResult.picks.forEach((side, i) => {
+        const r = ROUNDS[i];
+        const opt = side === "A" ? r.a : r.b;
+        lines.push("· " + (i + 1) + ". " + r.topic + ": " + opt.text);
+      });
+    } else {
+      lines.push("· 유형: 취향 게임 건너뜀");
+    }
+    return lines.join("\n");
+  }
+
+  function isIOS() {
+    return /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+
+  function renderDone(text) {
+    $("summary-text").textContent = text;
+    const body = encodeURIComponent(text);
+    const sep = isIOS() ? "&body=" : "?body=";
+    $("btn-sms").setAttribute("href", "sms:010-7402-5585" + sep + body);
+    $("btn-tel").setAttribute("href", "tel:010-7402-5585");
+    $("copy-status").textContent = "";
+    $("copy-status").className = "copy-status";
+    $("btn-copy").textContent = "내용 복사하기";
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    clearErrors();
+
+    const name = $("f-name").value.trim();
+    const phoneRaw = $("f-phone").value.trim();
+    const phoneDigits = phoneRaw.replace(/\D/g, "");
+    const consent = $("f-consent").checked;
+
+    let firstInvalid = null;
+
+    if (!name) {
+      setError("f-name", "err-name", "이름을 입력해 주세요.");
+      firstInvalid = firstInvalid || $("f-name");
+    }
+
+    if (!phoneRaw) {
+      setError("f-phone", "err-phone", "연락처를 입력해 주세요.");
+      firstInvalid = firstInvalid || $("f-phone");
+    } else if (!/^01[016789]\d{7,8}$/.test(phoneDigits)) {
+      setError("f-phone", "err-phone", "휴대폰 번호 형식을 확인해 주세요. (예: 010-1234-5678)");
+      firstInvalid = firstInvalid || $("f-phone");
+    }
+
+    if (!consent) {
+      $("f-consent").setAttribute("aria-invalid", "true");
+      $("consent-wrap").classList.add("invalid");
+      $("err-consent").textContent = "개인정보 수집·이용에 동의해 주세요.";
+      $("err-consent").classList.remove("hidden");
+      firstInvalid = firstInvalid || $("f-consent");
+    }
+
+    if (firstInvalid) {
+      firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+      try { firstInvalid.focus({ preventScroll: true }); } catch (err) { firstInvalid.focus(); }
+      return;
+    }
+
+    lastSummary = buildSummary();
+    renderDone(lastSummary);
+    showView("view-done");
+  }
+
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (e) {}
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.left = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function resetAll() {
+    idx = 0;
+    picks = [];
+    locked = false;
+    if (lockTimer) { clearTimeout(lockTimer); lockTimer = null; }
+    lastResult = null;
+    lastSummary = "";
+    $("consult-form").reset();
+    clearErrors();
+    setResultMode(true);
+    showView("view-start");
+  }
+
+  /* ===== 이벤트 연결 ===== */
+  $("btn-start").addEventListener("click", startGame);
+  $("btn-skip").addEventListener("click", openFormFromSkip);
+  $("btn-back").addEventListener("click", goBack);
+  $("choice-a").addEventListener("click", () => choose("A"));
+  $("choice-b").addEventListener("click", () => choose("B"));
+  $("btn-retry").addEventListener("click", startGame);
+  $("btn-game-from-skip").addEventListener("click", startGame);
+
+  $("btn-goto-form").addEventListener("click", () => {
+    $("section-form").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  // 희망 층수: '상관없음'은 다른 선택과 함께 고를 수 없게 처리
+  document.querySelectorAll('input[name="floor"]').forEach((cb) => {
+    cb.addEventListener("change", () => {
+      const none = document.querySelector('input[name="floor"][data-none="true"]');
+      if (cb === none && cb.checked) {
+        document.querySelectorAll('input[name="floor"]').forEach((o) => {
+          if (o !== none) o.checked = false;
+        });
+      } else if (cb.checked && none) {
+        none.checked = false;
+      }
+    });
+  });
+
+  ["f-name", "f-phone"].forEach((id) => {
+    $(id).addEventListener("input", () => {
+      const errId = id === "f-name" ? "err-name" : "err-phone";
+      $(id).classList.remove("invalid");
+      $(id).removeAttribute("aria-invalid");
+      $(errId).textContent = "";
+      $(errId).classList.add("hidden");
+    });
+  });
+
+  $("f-consent").addEventListener("change", () => {
+    if ($("f-consent").checked) {
+      $("f-consent").removeAttribute("aria-invalid");
+      $("consent-wrap").classList.remove("invalid");
+      $("err-consent").textContent = "";
+      $("err-consent").classList.add("hidden");
+    }
+  });
+
+  $("consult-form").addEventListener("submit", handleSubmit);
+
+  $("btn-copy").addEventListener("click", async () => {
+    const status = $("copy-status");
+    const ok = await copyText(lastSummary);
+    if (ok) {
+      status.textContent = "복사됐어요. 카카오톡·문자 등에 붙여넣어 보내 주세요.";
+      status.className = "copy-status ok";
+      $("btn-copy").textContent = "복사됨 ✓";
+      window.setTimeout(() => { $("btn-copy").textContent = "내용 복사하기"; }, 2200);
+    } else {
+      status.textContent = "자동 복사가 안 됐어요. 아래 내용을 길게 눌러 직접 복사해 주세요.";
+      status.className = "copy-status bad";
+      try {
+        const range = document.createRange();
+        range.selectNodeContents($("summary-text"));
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch (e) {}
+    }
+  });
+
+  $("btn-edit").addEventListener("click", () => {
+    showView("view-result");
+    window.setTimeout(() => {
+      $("section-form").scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 60);
+  });
+
+  $("btn-restart").addEventListener("click", resetAll);
+
+  refreshStart();
+</script>
+</body>
+</html>
